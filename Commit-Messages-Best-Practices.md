@@ -13,7 +13,7 @@ Add a Signed-off-by line to commit messages by adding a line at the end of the c
 ```
 Signed-off-by:  Your Name <your_email@example.org>
 ```
-This line certifies that your Contributors adhere to the requirements by https://developercertificate.org/
+This line certifies that your contributions adhere to the requirements by https://developercertificate.org/
 
 git has a command option (-s) to automatically sign-off your commits:
 
