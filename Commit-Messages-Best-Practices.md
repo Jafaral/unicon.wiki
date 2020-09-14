@@ -1,4 +1,4 @@
-It is important to keep the commit messages tidy as many tools depends on having good formatted messages to produce "nice" output.
+It is important to keep the commit messages tidy since many tools depend on having good formatted messages to produce "nice" output.
 Usually you want to avoid using the option -m because you can't easily format your message that way. Configure git to open your preferred your text editor to write your commit message. 
 
 ```
