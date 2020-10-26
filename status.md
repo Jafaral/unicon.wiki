@@ -1,0 +1,1 @@
+![Build](https://github.com/Jafaral/unicon/workflows/Build/badge.svg)
