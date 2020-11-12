@@ -9,7 +9,7 @@ most modern CPU architectures such as i386, amd64, armhf, arm64, and ppc64el.
 Installation
 ------------
 The latest sources are available from Unicon's git repositories on Sourceforge and GitHub.
-To get the sources from either repos do:
+To get the sources from either repo do:
 
 ```
 git clone https://github.com/uniconproject/unicon.git
@@ -30,7 +30,7 @@ Build Instructions
 
 _Prerequisites_
 - Gnu/Unix utilities such as shell, make, grep, etc.
-- C language compiler such as gcc or clang
+- C language compiler that supports C99 such as gcc or clang
 
 
 ### Linux
@@ -50,12 +50,10 @@ make install
 ```
 
 ### macOS
-Install Xcode from macOS app store.
+Install Xcode command line tools (or all of Xcode) from macOS app store.
 After that the build steps are the same as those on Linux.
 
 ### Windows
-
-
 Run configure --help for configuration options help. You can also invoke
 make with -jN to run a faster/parallel build using up to N threads.
 
