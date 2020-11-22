@@ -95,11 +95,10 @@ Which is a shortcut for running:
 ```
 sh configure --build=x86_64-w64-mingw32
 ```
-The option `x86_64-w64-mingw32` make sure the build is 64-bit. After the script finishes do:
+The option `x86_64-w64-mingw32` ensures the build is 64-bit. After the script finishes do:
 ```
 make
 ```
-
 
 Help
 ----
