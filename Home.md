@@ -21,7 +21,7 @@ or
 git clone git://git.code.sf.net/p/unicon/unicon
 ```
 
-`git` is available via on linux via the standard package managers, for example on a Debian
+`git` is available via on linux via the standard package managers, for example on a Debian system
 
 ```
 sudo apt install git
@@ -66,7 +66,7 @@ make install
 ```
 
 ### macOS
-Install Xcode command line tools (or all of Xcode) from macOS app store.
+Install Xcode command line tools (or all of Xcode) from the macOS app store.
 After that the build steps are the same as those on Linux. To ensure using clang,
 explicitly set the compiler as follows: 
 
@@ -78,7 +78,7 @@ explicitly set the compiler as follows:
 
 - Download and run [mingw-get-setup.exe](https://sourceforge.net/projects/mingw/files/Installer/)
 
-   Go through the install process and  use it to install only msys-base. This will give you an MSYS (not MSYS2) environment with all needed Linux/gnu utils.
+   Go through the install process and  use it to install only msys-base. This will give you an MSYS (not MSYS2) environment with all the needed Linux/gnu utils.
 
 - Get MinGW64 compiler suite, [TDM package](https://jmeubank.github.io/tdm-gcc/) is known to work with Unicon.
 Most recent package is [9.2.0](https://jmeubank.github.io/tdm-gcc/articles/2020-03/9.2.0-release)
@@ -103,5 +103,5 @@ make
 Help
 ----
 
-Questions and comments to: jeffery@cs.uidaho.edu
+Questions and comments to: jeffery@unicon.org
 
