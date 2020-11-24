@@ -21,7 +21,7 @@ or
 git clone git://git.code.sf.net/p/unicon/unicon
 ```
 
-`git` is available via on linux via the standard package managers, for example on a Debian system
+`git` is available on linux via the standard package managers, for example on a Debian system
 
 ```
 sudo apt install git
