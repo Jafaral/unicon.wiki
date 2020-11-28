@@ -1,4 +1,5 @@
-	udb: fix path processing on Windows	increase yacc parse stack size
+	udb: fix path processing on Windows
+        iyacc: increase yacc parse stack size
 	Allow more flexibility when tunrning features on/off
 	Script Windows InnoSetup Installer
 	JSON library updates
