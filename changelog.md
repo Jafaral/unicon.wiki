@@ -1,4 +1,4 @@
-	udb: fix path processing on Windows
+	udb: fix path processing and 64-bit detection on Windows
 	iyacc: increase yacc parse stack size
 	Allow more flexibility when tunrning features on/off
 	Script Windows InnoSetup Installer
@@ -28,20 +28,18 @@
 	Fix GC problem in hgrow()
 	Fix GC deadlock in initial expressions
 	Add "Railroad" syntax diagrams to Appendix A
-	1st draft of testing code for list(L)
 	Make a variable tended to fix memory violation
 	Make list(n,x) produce an array, if possible
 	Fix leak of named semaphores when collecting coexprs
 	Add --options-with-dashes to the IPL options procedure
 	Add thread-safe version of large()
-	use getaddrinfo with gethost(&null) on Windows
 	define DEVMODE when developer mode is enabled
 	Improve locating iconx relative to the calling process
 	Add ipv6 support for the messaging facilities such as http
-	linker: fix bug when processing radix literals
+	Linker: fix bug when processing radix literals
 	runtime: fix race condition in close()
 	Fix GC bug during coexpr creation
 	Fix copy() to handle arrays
-	avoid memory violation in socket image()
+	Avoid memory violation in socket image()
 	ipl: add mathematical mceil() and mfloor()
 
