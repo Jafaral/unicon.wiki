@@ -1,7 +1,7 @@
 	udb: fix path processing and 64-bit detection on Windows
 	iyacc: increase yacc parse stack size
 	Allow more flexibility when tunrning features on/off
-	Script Windows InnoSetup Installer
+	Script Windows Inno Setup Installer
 	JSON library updates
 	Updates fixes to UniDoc
 	Make &version a generator
@@ -42,4 +42,5 @@
 	Fix copy() to handle arrays
 	Avoid memory violation in socket image()
 	ipl: add mathematical mceil() and mfloor()
+	New Heap Verification routines - section D.6.2 in the Implementation book
 
