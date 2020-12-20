@@ -17,7 +17,7 @@ Enhancements and Features:
 	Add --options-with-dashes to the IPL options procedure
 	Addition of test for new xoptions IPL procedure
 	ipl: add mathematical mceil() and mfloor()
-	New Heap Verification routines - section D.6.2 in the Implementation book
+	New Heap Verification routines
 
 Bug Fixes:
 
