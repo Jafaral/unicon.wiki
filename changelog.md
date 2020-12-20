@@ -19,7 +19,7 @@ Enhancements and Features:
 	ipl: add mathematical mceil() and mfloor()
 	New Heap Verification routines - section D.6.2 in the Implementation book
 
-Fixes:
+Bug Fixes:
 
 	udb: fix path processing and 64-bit detection on Windows
 	iyacc: increase yacc parse stack size
